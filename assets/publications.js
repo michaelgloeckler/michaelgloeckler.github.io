@@ -1,11 +1,11 @@
 const scholarURL = 'https://scholar.google.com/citations?user=k0v3AFMAAAAJ&hl=en';
 const publicationsData = [
   {
-    id:'scope', year:2026, venue:'In submission',
+    id:'scope', year:2026, venue:'arXiv preprint',
     title:'SCoPE: Leveraging Search and Confirmatory Patterns in Eye-Gaze Improves Gaze-Guided Medical Image Analysis',
     authors:'Michael Glöckler, Hannah Kniesel, Xi Wang, and Timo Ropinski', image:'scope-teaser.webp',
     description:'Finding-conditioned scanpath prediction with separate search and confirmatory fixation patterns.',
-    project:'scope/index.html', local:true, links:[[null,'arXiv (soon)'],[null,'Code (soon)']]
+    project:'scope/index.html', local:true, links:[['https://arxiv.org/abs/2612.00189','arXiv'],[null,'Code (soon)']]
   },
   {
     id:'xglass', year:2026, venue:'WACV 2027',
